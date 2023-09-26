@@ -94,7 +94,10 @@ Kraken2 operates by taking short DNA sequence reads and classifying them based o
 
 ### MetaBAT2
 
-**Purpose**: Bins assembled contigs into discrete clusters.
+**Purpose**: Bins assembled contigs into discrete clusters. MetaBAT 2 is employed in the MetaAMRTracker pipeline to bin assembled contigs into putative individual genomes, or "bins". It uses both sequence composition and abundance information to group contigs that likely originate from the same genome. This allows for more targeted downstream analysis, such as identifying antimicrobial resistance genes specific to certain bacterial taxa in wastewater samples.
+
+![image](https://github.com/HIStateHealth/MetaAMR_Tracker/assets/138935158/e01cfbd8-ec93-4d2b-b7ce-feeb510a9e61)
+
 
 ### QUAST
 
