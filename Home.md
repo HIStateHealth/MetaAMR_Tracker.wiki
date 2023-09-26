@@ -46,15 +46,16 @@ This documentation outlines the ARM (Antimicrobial Resistance Monitoring) pipeli
 
 **Purpose**: Initial quality control and metrics for raw sequencing reads.
 
+
+![image](https://github.com/HIStateHealth/MetaAMR_Tracker/assets/138935158/f174160d-c649-4ba6-8083-4462c9df6e7c)
+
+
 ### Trimmomatic
 
 **Purpose**: Trim or remove low-quality bases and sequences.
 
 ![image](https://github.com/HIStateHealth/MetaAMR_Tracker/assets/138935158/61d4f747-9890-44b1-ab3b-10847835f41c)
 
-
-
-![image](https://github.com/HIStateHealth/MetaAMR_Tracker/assets/138935158/f174160d-c649-4ba6-8083-4462c9df6e7c)
 
 
 
