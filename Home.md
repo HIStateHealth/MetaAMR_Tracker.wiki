@@ -87,7 +87,10 @@ Kraken2 operates by taking short DNA sequence reads and classifying them based o
 
 ### MEGAHIT
 
-**Purpose**: Assembles high-quality reads into contigs.
+**Purpose**: MegaHit is used in the MetaAMRTracker pipeline to assemble DNA reads into longer sequences known as contigs. It constructs a de Bruijn graph from the input reads and traverses this graph to generate **_contigs_**. These contigs serve as the basis for downstream analyses like taxonomic identification and AMR gene detection in wastewater samples.
+
+![image](https://github.com/HIStateHealth/MetaAMR_Tracker/assets/138935158/c7cb67b3-87e6-4898-a8f8-c776c604e85b)
+
 
 ### MetaBAT2
 
