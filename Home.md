@@ -78,6 +78,13 @@ In the context of tracking antimicrobial resistance (AMR), understanding the mic
 
 **Purpose**: Kraken2 is used for taxonomic classification of metagenomic sequences. It identifies the microbial organisms present in a wastewater sample. In the MetaAMRTracker pipeline, Kraken2 helps to associate identified antimicrobial resistance genes with specific microbial species.
 
+Kraken2 operates by taking short DNA sequence reads and classifying them based on a pre-built database of known genomes. It breaks down each read into k-mers, which are smaller pieces of DNA, and then uses these k-mers to match against its database. By doing this, Kraken2 can quickly identify the microbial species present in your sample. 
+
+
+![image](https://github.com/HIStateHealth/MetaAMR_Tracker/assets/138935158/e9367efb-6f83-44a5-aa00-7ff2532d8f15)
+
+
+
 ### MEGAHIT
 
 **Purpose**: Assembles high-quality reads into contigs.
